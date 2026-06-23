@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I'm Vansh!
 
-<!--
-**rathore23vansh/rathore23vansh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🌱 Currently learning **Java, Node.js, MongoDB, and AWS**
+- 💻 Passionate about **web development & cloud computing**
+- 🎯 Exploring **OOP concepts, networking, and containerization**
+- 🎮 Gamer at heart (Valorant 🎯)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+![Vansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=rathore23vansh&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rathore23vansh&layout=compact&theme=radical)
+
+---
+
+
+
+---
+
+## ✨ Fun Stuff
+- 📝 I love writing clean, beginner‑friendly tutorials
+- 📚 Always curious about **modern AI & data science**
+- 🕹️ Tweaking my **Valorant settings** for peak performance
+
+---
+
+## 📫 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vansh-singh-rathore-135733284/)
+
